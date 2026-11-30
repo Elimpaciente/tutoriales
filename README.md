@@ -1,0 +1,3 @@
+# Vacío
+
+Repositorio vaciado.
